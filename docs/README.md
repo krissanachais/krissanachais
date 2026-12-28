@@ -1,9 +1,9 @@
-# krissanachais.github.io
+# krisscode.dev
 
 > Personal portfolio website of **Krissanachai Sararam (กฤษณชัย สาระรัมย์)**  
 > นักวิชาการคอมพิวเตอร์ปฏิบัติการ · สำนักงานสถิติแห่งชาติ (NSO Thailand)
 
-🌐 **Live:** https://krisscode.dev · https://krissanachais.github.io
+🌐 **Live:** https://krisscode.dev
 
 ---
 
@@ -101,7 +101,7 @@ open-source projects. Designed with a modern Meelo-inspired layout, a full
 
 | Repo                                                                                | Description    |
 | ----------------------------------------------------------------------------------- | -------------- |
-| [krissanachais.github.io](https://github.com/krissanachais/krissanachais.github.io) | This portfolio |
+| [krissanachais/docs](https://github.com/krissanachais/krissanachais/tree/main/docs) | This portfolio |
 
 > Private work (NSO internal systems) lives in private repositories under
 > [@krissanachais](https://github.com/krissanachais).

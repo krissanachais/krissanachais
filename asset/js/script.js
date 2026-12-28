@@ -23,7 +23,12 @@
   (function theme() {
     const root = document.documentElement;
     const btn = $("#themeToggle");
-    const saved = localStorage.getItem("theme");
+    // Storage throws when the browser blocks it; the theme then lasts for
+    // this visit only, and the rest of this script still runs.
+    let saved = null;
+    try {
+      saved = localStorage.getItem("theme");
+    } catch (e) {}
     const prefersDark = window.matchMedia(
       "(prefers-color-scheme: dark)",
     ).matches;
@@ -48,7 +53,9 @@
     if (btn) {
       btn.addEventListener("click", () => {
         const next = (current = current === "dark" ? "light" : "dark");
-        localStorage.setItem("theme", next);
+        try {
+          localStorage.setItem("theme", next);
+        } catch (e) {}
         if (!document.startViewTransition || reduceMotion) {
           apply(next);
           return;

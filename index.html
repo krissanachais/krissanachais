@@ -725,7 +725,14 @@
             </div>
 
             <div class="reveal" style="transition-delay: 0.1s">
-              <form class="cform" id="contactForm" novalidate>
+              <!-- method="dialog" outside a <dialog> submits nowhere, so the
+                   fields never reach the URL if script.js doesn't run -->
+              <form class="cform" id="contactForm" method="dialog" novalidate>
+                <noscript>
+                  <p class="form-status">
+                    ฟอร์มนี้ต้องใช้ JavaScript ติดต่อผมทาง Telegram หรือ X ได้ครับ
+                  </p>
+                </noscript>
                 <div class="fg">
                   <label for="cfName">ชื่อ</label>
                   <input

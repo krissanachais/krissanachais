@@ -26,8 +26,36 @@
 
 </details>
 
-<p align="center">
-  <a href="https://krisscode.dev">krisscode.dev</a> ·
-  <a href="https://t.me/krissanachais">Telegram</a> ·
-  <a href="https://x.com/MogItPure">X</a>
-</p>
+## Experience
+
+| Period | Role | Organization |
+| --- | --- | --- |
+| 2024 to present | Computer Technical Officer | National Statistical Office, Ministry of Digital Economy and Society |
+| 2023 to 2024 | Computer Technical Officer | Department of Fisheries, Ministry of Agriculture and Cooperatives |
+| 2022 to 2023 | Computer Academic | Digital Economy and Society Development Fund |
+
+## Projects
+
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [krisscode.dev](https://krisscode.dev) ([source](./docs)) | Personal portfolio, light and dark themes, no build step | HTML, CSS, JavaScript |
+| Internal NSO systems (private) | CRM, repair requests, meeting room booking, surveys, notification bots, URL shortener, online forms | TypeScript, JavaScript, PHP, Blade |
+
+## Contact
+
+Happy to talk about data, web apps, LINE API and digital government work.
+
+- Website: [krisscode.dev](https://krisscode.dev) (includes a contact form)
+- Telegram: [@krissanachais](https://t.me/krissanachais)
+- X: [@MogItPure](https://x.com/MogItPure)
+
+<details>
+<summary>What is in this repository</summary>
+
+| Path | Contents |
+| --- | --- |
+| `README.md` | This profile page |
+| `hero-*.svg`, `cards-*.svg` | Profile artwork for dark and light themes |
+| [`docs/`](./docs) | Source of krisscode.dev, served by GitHub Pages |
+
+</details>

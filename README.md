@@ -40,7 +40,7 @@
 | --- | --- | --- |
 | [krisscode.dev](https://krisscode.dev) ([source](./docs)) | Personal portfolio, light and dark themes, no build step | HTML, CSS, JavaScript |
 | [HanDee](https://han-dee.krisscode.dev) (free to use) | Thai bill splitting with share links, QR and slip upload, no sign-up | Next.js, TypeScript, Redis |
-| [s.krisscode.dev](https://s.krisscode.dev) (free to use) | URL shortener with QR codes and safe preview, no sign-up, no ads | Next.js, TypeScript, Cloudflare Workers, D1 |
+| [YohLink](https://s.krisscode.dev) (free to use) | URL shortener with QR codes and safe preview, no sign-up, no ads | Next.js, TypeScript, Cloudflare Workers, D1 |
 | Internal NSO systems (private) | CRM, repair requests, meeting room booking, surveys, notification bots, URL shortener, online forms | TypeScript, JavaScript, PHP, Blade |
 
 ## Contact

@@ -1018,6 +1018,123 @@ body.menu-open {
   color: var(--mid);
 }
 
+/* ── FREE APPS ── */
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-75);
+  min-height: 44px;
+  padding: 0 var(--s-200);
+  border: 1px solid var(--indigo);
+  border-radius: var(--r-lg);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--indigo);
+  text-decoration: none;
+}
+.btn-ghost:hover {
+  background: color-mix(in srgb, var(--indigo) 12%, transparent);
+}
+.free-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--s-300);
+}
+.free-card {
+  --app: var(--indigo);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 2px solid color-mix(in srgb, var(--app) 60%, var(--border));
+  box-shadow: 0 16px 48px color-mix(in srgb, var(--app) 18%, transparent);
+}
+.free-card--handee {
+  --app: #e0a92a;
+}
+.free-card--yohlink {
+  --app: #2f8ff0;
+}
+.free-shot {
+  display: block;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border);
+}
+.free-shot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+.free-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--s-200);
+  padding: var(--s-300);
+}
+.free-head {
+  display: flex;
+  align-items: center;
+  gap: var(--s-100);
+}
+.free-logo {
+  width: auto;
+  height: 48px;
+}
+.free-name {
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 700;
+}
+.free-tag {
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--mid);
+}
+.free-badge {
+  margin-left: auto;
+  padding: var(--s-25) var(--s-100);
+  border-radius: var(--r-full);
+  background: var(--app);
+  color: #000;
+  font-size: 14px;
+  font-weight: 700;
+}
+.free-desc {
+  color: var(--mid);
+}
+.free-list {
+  list-style: none;
+  display: grid;
+  gap: var(--s-75);
+  font-size: 14px;
+}
+.free-list li {
+  display: flex;
+  align-items: center;
+  gap: var(--s-75);
+}
+.free-list i {
+  color: var(--app);
+}
+.free-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-100) var(--s-200);
+  margin-top: auto;
+}
+.free-host {
+  font-size: 12px;
+  color: var(--light);
+}
+@media (min-width: 768px) {
+  .free-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
 /* ── PROJECTS ── */
 #git-work {
   background: var(--fill);
@@ -1590,11 +1707,6 @@ footer {
   .contact-grid {
     grid-template-columns: 1fr 1fr;
     gap: var(--s-700);
-  }
-}
-@media (min-width: 1024px) {
-  .git-grid.git-grid--two {
-    grid-template-columns: repeat(2, 1fr);
   }
 }
 @media (max-width: 1023px) {

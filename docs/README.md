@@ -53,7 +53,7 @@ open-source projects. It has a full
 ├── 404.html              # Branded not found page
 ├── privacy.html          # Privacy notice
 ├── asset/
-│   ├── css/style.css     # All styles, light + dark themes
+│   ├── css/site.css     # All styles, light + dark themes
 │   ├── js/theme-init.js  # Applies saved theme before first paint
 │   ├── js/script.js      # Core behaviour (theme, nav, form, reveals)
 │   ├── js/fx.js          # Visual effects (constellation, cursor, magnetic buttons)

@@ -74,7 +74,7 @@ open-source projects. It has a full
 | **About**      | Background and personal profile                              |
 | **Skills**     | Primary & Secondary skill groups + animated tech marquee     |
 | **Focus**      | Three focus areas: Web app · Data & statistics · Automation  |
-| **Projects**   | GitHub profile summary and private NSO projects         |
+| **Projects**   | Free public services (HanDee, s.krisscode.dev), GitHub profile summary and private NSO projects         |
 | **Experience** | Work history timeline (NSO, กรมประมง, สดช.)                  |
 | **Contact**    | Email, GitHub, Telegram, X links + message form              |
 

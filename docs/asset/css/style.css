@@ -521,7 +521,8 @@ body.menu-open {
   }
 }
 .hero-h1 {
-  font-size: 48px;
+  /* shrinks below ~370px so "Krissanachai" is not clipped */
+  font-size: min(48px, 13vw);
   line-height: 1;
   letter-spacing: -0.03em;
   max-width: 680px;
